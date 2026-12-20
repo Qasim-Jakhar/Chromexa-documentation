@@ -4,7 +4,7 @@ Chromexa is a browser-based color converter for designers and developers. Enter 
 RGB, HSL, CMYK, HSV, HWB, or OKLCH value to quickly preview it and get copy-ready
 equivalent values in every supported format.
 
-[Use Chromexa](https://chromexa.vercel.app)
+<a href="https://chromexa.vercel.app" target="_blank" rel="noopener noreferrer">Use Chromexa</a>
 
 ## Documentation
 
