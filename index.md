@@ -1,6 +1,6 @@
-# Chromexa Documentation
+# ShiftSwatch Documentation
 
-Chromexa is a browser-based color format converter for designers and developers. It converts colors between HEX, RGB, HSL, CMYK, HSV, HWB, and OKLCH, with a live preview and copy-ready results.
+ShiftSwatch is a browser-based color format converter for designers and developers. It converts colors between HEX, RGB, HSL, CMYK, HSV, HWB, and OKLCH, with a live preview and copy-ready results.
 
 ## Documentation
 
@@ -22,4 +22,4 @@ The primary converter accepts a color value and identifies its format automatica
 
 Each valid input produces equivalent HEX, RGB, HSL, CMYK, HSV, HWB, and OKLCH values. Invalid values do not produce conversion cards and are identified with an invalid-input state.
 
-Chromexa is implemented with Next.js, React, Tailwind CSS, Mongoose, and MongoDB. It is deployed at [chromexa.vercel.app](https://chromexa.vercel.app).
+ShiftSwatch is implemented with Next.js, React, Tailwind CSS, Mongoose, and MongoDB. It is deployed at [shiftswatch.vercel.app](https://shiftswatch.vercel.app).
